@@ -1,7 +1,7 @@
 
 ## Getting Started
 You can simply download the package and explore the classes.
-I'll try to keep Namespaces used very close to Microsoft choiches so it shoul be esier to fine what you're looking for.
+I'll try to keep Namespaces very close to Microsoft's choiches so it should be easy to find out what you're looking for.
 
 Anyway here's a small list of namespaces with some features in the library:
 
